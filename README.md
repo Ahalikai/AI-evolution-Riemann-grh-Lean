@@ -5,7 +5,6 @@ A Lean 4 formalization of the Riemann Hypothesis and the Generalized Riemann Hyp
 The compact edition is in [`grh-compact/`](grh-compact/); current score: **52,347** lines (compressed from the 76,166-line baseline).
 
 * **Project Page**: <https://www.518zs.cn/static/LLM4Math.html>
-* **Updates**: Evolution results are synced daily at **12:00 & 24:00 (UTC+8)**.
 
 ---
 
